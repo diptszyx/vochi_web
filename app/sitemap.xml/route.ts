@@ -22,6 +22,7 @@ const ENTRIES: Entry[] = [
   { path: "/docs", lastModified: "2026-08-27" },
   { path: "/changelog", lastModified: "2026-08-27" },
   { path: "/privacy", lastModified: "2026-08-27" },
+  { path: "/slipday/privacy", lastModified: "2026-12-10" },
   { path: "/terms", lastModified: "2026-08-27" },
 ];
 
